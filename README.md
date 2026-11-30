@@ -1,4 +1,4 @@
-# sandbox-service-template
+# sandbox-service-a
 
 [sandbox-platform](https://github.com/nagiyu/sandbox-platform) を参照するサービスの雛形。「Use this template」から新しいサービスを作る。
 
