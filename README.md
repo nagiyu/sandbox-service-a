@@ -1,5 +1,7 @@
 # sandbox-service-a
 
+このリポジトリは、仕組みを確かめるための検証用である。
+
 [sandbox-platform](https://github.com/nagiyu/sandbox-platform) を参照するサービスの雛形。「Use this template」から新しいサービスを作る。
 
 ## 作った直後にやること
