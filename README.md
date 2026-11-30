@@ -16,3 +16,4 @@
 | `tsconfig.json` | `@nagiyu/sandbox-tsconfig` の `base.json` |
 | `package.json` | `@nagiyu/sandbox-common` |
 | `.claude/settings.json` | Claude plugin `platform-rules` |
+
